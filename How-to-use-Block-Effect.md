@@ -13,3 +13,4 @@
 ```
 btw duration is in ticks!
 
+add `"enabled" : false` to disable existing block effects.
